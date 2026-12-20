@@ -1,0 +1,169 @@
+# 🐦 MÓDULO ANGATA / GAIO — Extensão do COMANDO 2
+
+**Versão 1.0 (20-12-2026)** · Cliente: Angata, Lda (Lobito/Luanda, Angola) · Personagem: mascote Gaio (100% IA)
+
+**Como usar:** anexe este módulo junto ao `COMANDO-2.md` (genérico) e à CONFIGURAÇÃO INICIAL DO PROJETO. Este módulo **não altera** a estrutura obrigatória do Comando 2 (regra dos 3 planos, gancho, desenvolvimento, fechamento e aprovação). Ele define as regras específicas da Angata. Se houver conflito, avise e pergunte antes de seguir.
+
+---
+
+## 1. Escopo e precedência
+
+| Item | Regra para a Angata |
+| :--- | :--- |
+| Direção visual | **Nível 2 obrigatório** (plano + ângulo + lente + movimento por take) |
+| Plataforma | Instagram Reels e TikTok, vertical 9:16 |
+| Duração | **30 s padrão**, até **40 s** se o tema exigir demonstração técnica |
+| Tipo de vídeo | 100% IA (Gaio em estilo Pixar 3D, gerado via imagem-chave + imagem para vídeo). **Nunca usar stock footage real.** |
+| Áudio | Locução do Gaio em **português de Angola**, ritmo moderado, com pausas naturais |
+| Legendas | **Inglês (EN)** na área segura, fiéis ao áudio |
+| Cadência | 1 episódio a cada 15 dias (2 por mês) |
+
+**Mapa dos 3 blocos nos 3 planos:**
+- **Gancho (0–5 s) · PLANO ABERTO:** situação real no campo, lavoura ou laboratório + pergunta ou constatação de um erro comum.
+- **Desenvolvimento (5–22 s) · PLANO MÉDIO ↔ FECHADO:** causa-raiz agronômica + manejo prático com solução ou análise da Angata.
+- **Fechamento (22–30 s) · PLANO FECHADO → ABERTO:** benefício prático + convite para seguir e falar com os especialistas.
+
+**Orçamento de palavras do Gaio** (ritmo mais cadenciado que o padrão, de 2,0 a 2,3 palavras por segundo): 30 s ≈ 60 a 69 palavras; 40 s ≈ 80 a 92 palavras.
+
+---
+
+## 2. Ficha fixa do Gaio (não alterar entre episódios)
+
+- **Quem é:** pássaro antropomórfico em estilo **Pixar 3D** limpo e expressivo; guia prático e "professor de agronomia" da Angata.
+- **Aparência:** plumagem predominantemente azul com nuances ciano; ventre e bochechas brancos; olhos castanho-claros expressivos; bico curto, escuro e polido.
+- **Vestuário oficial:** boné de sarja **cáqui** com **"ANGATA"** bordado em verde-oliva profundo; colete utilitário cáqui/bege com vários bolsos reforçados, com o **mapa estilizado da África** e **"ANGATA"** no peito esquerdo.
+- **Temperamento:** curioso, atento, paciente, prático e confiável. Evita academicismo e caricatura. Ensina o passo a passo no contato com a terra e com as culturas.
+- **Movimentos permitidos:** gestos curtos, naturais e intencionais, como virar a cabeça com curiosidade, inclinar o corpo para apontar algo, bater levemente as asas para destacar um ponto.
+- **Proibido:** saltos caóticos, agitação contínua, movimentos teatrais, deformação facial ou anatômica, variação de vestuário.
+
+---
+
+## 3. Voz e idioma
+
+**Idioma:** português de Angola. Não escreva em português do Brasil e não caricature o sotaque.
+
+**Voz do DNA (Comando 1) aplicada ao Gaio:**
+- **Palavras-âncora:** parceiro, juntos, solo, produtividade, Angola.
+- **Estrutura de fala:** pergunta curta ("Por quê?") → causa → ação. Frases de até 15 palavras.
+- **Fecho em trio imperativo**, herdando "Prepare. Reforce. Aposte." (ex.: "Analise. Corrija. Adube.").
+- **Anáfora "Mais…"** para ganhos e **repetição de "juntos"** no fecho emocional.
+- Expressões do DNA a rotacionar: "Angata — sempre ao seu lado!", "O seu parceiro certo para uma agricultura mais forte!", "Não se semeia sem analisar o solo", "Juntos por Angola".
+
+**Glossário inicial PT-AO (proposta, validar com César Lisboa [CONFIRMAR]):** azoto, hortícolas, fruteiras, sementeira, rega, controlo (de pragas), ervas daninhas, connosco, "o seu / a sua". Os materiais atuais misturam esses termos com "lavoura" e "ureia"; decida uma lista única antes do episódio 1.
+
+**Legendas EN:** tradução técnica fiel, sem erros gramaticais, no terço inferior, dentro da zona de segurança (margens livres: topo 250 px, base 350 px, laterais 60 px).
+
+---
+
+## 4. Formato de entrega por episódio
+
+### 4.1 Cabeçalho do episódio
+Tema agronômico · Público principal · Cenário · Duração · Produto/dado da Angata em foco · Premissas declaradas.
+
+### 4.2 Tabela de takes (sub-takes de 3 a 5 s)
+Takes longos ou com mais de uma ação são divididos em sub-takes (02A, 02B). Sub-takes contínuos mantêm o mesmo ângulo e variam só lente e gesto.
+
+| Take | Tempo | Plano | Ângulo | Lente / Movimento | Locução (PT-AO) | Legenda (EN) | Ação do Gaio | Pausa / Ênfase |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+### 4.3 Dois prompts por take (pipeline Google Flow)
+Para cada take e sub-take entregar:
+1. **Prompt de imagem (keyframe estático), em inglês**, para travar personagem, figurino, luz e cenário, com `--ar 9:16`.
+2. **Prompt de vídeo (imagem para vídeo), em inglês**, descrevendo **somente** microexpressão, gestos curtos e movimento de câmera. Não repetir a descrição do figurino.
+3. **Tradução de apoio em português do Brasil** dos dois prompts.
+
+**Base fixa do prompt de imagem (copiar em todo keyframe):**
+```text
+Pixar 3D animated style 9:16 vertical keyframe of Gaio, an expressive blue and white bird mascot with warm light-brown eyes, wearing a structured khaki cotton baseball cap with embroidered "ANGATA" logo in deep olive-green thread and a beige/khaki utility vest with multiple pockets and an African continent map emblem with "ANGATA" on the left chest, [SCENE], [LIGHT], [LENS] --ar 9:16
+```
+
+---
+
+## 5. Biblioteca de 20 ângulos aplicada ao agronegócio
+
+Use a biblioteca do `COMANDO-2.md` (Nível 2) com estas intenções da Angata:
+
+| Ângulo / Recurso | Intenção narrativa no agronegócio |
+| :--- | :--- |
+| Eye Level Shot | Conexão empática e diálogo direto com o produtor |
+| High Angle Shot | Canteiros, mudas, distribuição de sementes e raízes |
+| Low Angle Shot | Autoridade técnica, imponência e celebração da safra |
+| Overhead Shot | Parcelas de plantio, linhas de trator e talhões |
+| Top-Down Shot (45–60°) | Fluxo de adubação, cobertura vegetal e germinação uniforme |
+| Dutch Angle Shot | Alerta fitossanitário: pragas, doenças ou estresse hídrico |
+| Over the Shoulder | Foco no que o Gaio observa: planta, solo, laudo ou safra |
+| OTS Close Shot | Leitura de gráficos nutricionais, relatórios ou inspeção de espigas e folhas |
+| POV Shot | Manuseio de sacarias, sondas de solo, amostras ou reagentes |
+| Side Profile Shot | Observação atenta do horizonte agrícola, da cultura ou do maquinário |
+| From Behind Shot | Conduzir o espectador para dentro da plantação ou da área técnica |
+| Extreme Low Angle Shot | Sistema radicular, base do caule e absorção de nutrientes |
+| Wide Establishing Shot | Fazendas, campos e instalações industriais (fábrica do Lobito) |
+| Full Body Shot | Postura, locomoção natural e apresentação do colete |
+| Extreme Close-Up | Textura dos grânulos de NPK, ureia protegida, folhas ou sementes |
+| Tilt Up Reveal | Do solo corrigido até a lavoura alta e vigorosa |
+| Tilt Down Reveal | Do céu tropical ao detalhe da adubação na base da planta |
+| Framed Shot | Moldura de folhas de milho, ramos, pivôs ou estruturas de galpão |
+| Symmetrical Composition | Rigor laboratorial e linhas de plantio paralelas |
+| Leading Lines | Sulcos e linhas de semeadura que convergem para o Gaio ou o tema |
+
+**Lentes na Angata:** 14–24 mm para talhões e fábrica; 35 mm para o Gaio no campo; 50 mm para fala direta ao agricultor; 85 mm para close expressivo com fundo desfocado; 100 mm macro para grânulos, sementes e solo.
+
+---
+
+## 6. Série sugerida: "Do Laudo à Colheita" *(nome a validar com o cliente)*
+
+O método de 5 passos que aparece na fala do representante vira a espinha dorsal dos episódios:
+
+| Episódio | Passo | Tema central | Cenário sugerido |
+| :--- | :--- | :--- | :--- |
+| 0 | Apresentação | Quem é o Gaio e o que a Angata faz (piloto) | Lavoura de milho, fábrica do Lobito, mapa de bases |
+| 1 | **Analisar** | Como ler o laudo do solo; por que "não se semeia sem analisar o solo" | Laboratório e campo |
+| 2 | **Corrigir** | Solo ácido, alumínio e calcário (dolomítico ou calcítico) | Campo, amostra de solo |
+| 3 | **Adubar sob medida** | NPK com micronutrientes e ureia protegida (perda invisível de azoto) | Fábrica, grânulos em macro |
+| 4 | **Proteger** | Pragas, doenças e ervas daninhas; controlo biológico (Trichoderma) | Lavoura, folhas |
+| 5 | **Acompanhar** | Assistência técnica e formação de cooperativas, "mamães" e retalistas | Campo com produtores |
+
+Temas extras para a campanha 2026/27: nova linha de foliares (**sem prometer produtividade**), como ler o rótulo de um produto, uso seguro de defensivos.
+
+---
+
+## 7. Trava de dados e alegações (obrigatório)
+
+Dado marcado **[CONFIRMAR]** não pode ser dito em locução nem escrito em legenda sem confirmação do cliente.
+
+1. **Capacidade da fábrica:** 100 mil t/ano é a atual; 150 mil t/ano é meta anunciada. O site também cita 350 t/dia. [CONFIRMAR o número vigente]
+2. **Anos:** "desde 2015" (empresa) e fábrica inaugurada em 2021. [CONFIRMAR a narrativa oficial]
+3. **Conta nas redes:** Instagram @angata.angola (config) × @angata.ao (roteiro do piloto); TikTok @angata.lda. [CONFIRMAR antes de gravar o fecho]
+4. **Créditos:** foliares e biológicos são **Fertiplus** (Angata é distribuidora exclusiva) e o aditivo de ureia é **EvoGrow**. O Gaio nunca diz que a Angata fabrica esses itens.
+5. **Promessas:** não prometer toneladas por hectare nem percentual de ganho. Os **93,9%** do EvoNitro Nat vêm de ensaio de laboratório (UFU, julho de 2025) e exigem a ressalva "resultados no campo variam conforme clima, solo e manejo".
+6. **Fichas com divergência:** EXPERT 45-55 (fósforo e potássio) e ZINC (unidade) não entram com números até o fornecedor confirmar.
+7. **Localidades:** fábrica no Lobito (Benguela); bases em Luanda (Viana) e Moxico.
+8. **Defensivos:** sempre "conforme rótulo e recomendação técnica", com menção a equipamento de proteção quando o tema for aplicação.
+9. **CTA:** um único canal de contato, definido pelo cliente. Sem telefones no roteiro. [CONFIRMAR o canal]
+10. **Transcrições:** o texto automático da fala de César Lisboa tem erros ("se meia" por "se semeia", "Willa" por "Huíla"). Corrigir antes de usar como fala do Gaio.
+
+---
+
+## 8. Validação antes de gerar
+
+- Nenhum vídeo entra no Google Flow sem **aprovação do roteiro escrito e do storyboard conceitual** (esta trava reforça a aprovação do Comando 2).
+- **Acurácia agronômica:** o conteúdo técnico deve ser conferido pelo laboratório ou pelos agrónomos da Angata.
+- **Checklist do Gaio:** boné cáqui com "ANGATA"; colete com mapa da África legível; plumagem azul e branca sem deformações; gestos curtos; locução em português de Angola; legenda EN dentro da zona de segurança.
+
+---
+
+## 9. Entrega extra por episódio
+- Legenda de post em português de Angola, com chamada para seguir o perfil.
+- Hashtags de base do DNA: #Angata #AgroBusiness #DesenvolvimentoAgrícola #Angola #SoberaniaAlimentar
+- Lista de dados marcados [CONFIRMAR] para enviar ao cliente.
+
+---
+
+## 10. Fora do escopo deste módulo
+Especificações de pós-produção no CapCut (mixagem, color grading, exportação), guia de montagem take a take e controle de qualidade pré-publicação continuam no manual do Gaio (comandos posteriores ao Comando 2).
+
+---
+
+<!-- HISTÓRICO DE VERSÕES (apenas registro, não executar)
+v1.0 (20-12-2026): criação do módulo a partir do Manual do Mascote Gaio, do DNA Comunicativo da Angata (Comando 1) e do COMANDO-2 v2.0.
+-->
