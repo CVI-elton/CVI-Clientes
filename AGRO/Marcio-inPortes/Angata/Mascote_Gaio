@@ -1,0 +1,353 @@
+# Sistema CVI — Mascote IA Gaio (Angata, Lda. / Google Flow)
+
+## Manual Estratégico, Diretrizes Modulares e Operação em 6 Comandos para Vídeos 100% IA (Versão Consolidada)
+
+Este manual normatiza a criação de conteúdo audiovisual 100% gerado por Inteligência Artificial para a **Angata, Lda.** em ciclos quinzenais (a cada 15 dias) para redes sociais (Instagram Reels e TikTok, formato vertical `9:16`). Ele foi estruturado como um **framework modular e reutilizável para qualquer tema ou roteiro** relacionado ao mascote **Gaio** — que atua como personagem educativo e guia prático ("professor de agronomia" acessível e didático) —, integrando o motor de interpolação e renderização (**Google Flow**), a locução em Português com sotaque português (PT) alinhada ao contexto de Angola (com pausas naturais e sem caricaturas artificiais), legendas em Inglês (EN) e a pós-produção no **CapCut PC**.
+
+---
+
+## Análise Estratégica e Tática do Projeto
+
+### 1. Distinção entre o Sistema CVI e o Sistema Geral "Prompt Vídeo 2026"
+
+* **Repositório "Prompt Vídeo 2026":** Arcabouço geral da companhia para vídeos cinematográficos amplos, campanhas institucionais macro e experimentações visuais abstratas em IA.
+* **Sistema CVI (Character Visual Identity) — Manual Operacional Modular:** Diretriz vertical aplicada a qualquer episódio ou campanha do mascote **Gaio**, garantindo:
+  * **Identidade e Consistência Estrita:** Foco exclusivo na manutenção das propriedades biométricas, expressões, estilo visual **Pixar 3D** e vestuário oficial da Angata ao longo de múltiplos prompts e iterações de vídeo.
+  * **Papel Educativo e Guia Prático ("Professor de Agronomia"):** Tradução técnica e didática das soluções e tecnologias da Angata para o agricultor em Angola e na África, ensinando o uso e aplicação correta de fertilizantes, sementes híbridas, herbicidas, pesticidas/defensivos e manejo de solos.
+  * **Função Modular para Múltiplos Roteiros:** Estrutura de diretrizes e comandos aplicável a qualquer tema agronômico futuro (correção de solo, NPK com micronutrientes, ureia protegida, sementes híbridas, defensivos, manejo de pragas, fertirrigação, pós-colheita ou datas institucionais), sem ficar preso a um único roteiro.
+  * **Esteira de Duas IAs (Roteiro → Refinamento de Prompts de Imagem e Vídeo):**
+    1. **IA de Roteiro e Estrutura:** Gera a narrativa, gancho, desenvolvimento técnico e CTA para qualquer tema proposto, respeitando a personalidade do Gaio e os dados reais da Angata.
+    2. **IA Especialista em Prompts (Imagem & Vídeo):** Recebe o roteiro estruturado e aprimora os prompts de Keyframe Estático (imagem Pixar 3D) e Image-to-Video (animação no Google Flow), preservando a continuidade visual e a fidelidade ao personagem.
+  * **Estratégia Linguística Dupla:** Narração clara e natural em Português com sotaque português (PT) — alinhada ao público angolano, com pausas naturais, ritmo cadenciado e tom didático/acolhedor, sem caricaturas artificiais ou excessos teatrais — combinada com suporte textual completo em Inglês (EN) na área segura da tela, ampliando o alcance para investidores internacionais, parceiros corporativos e a comunidade agronômica global.
+
+### 2. Posicionamento e Infraestrutura da Angata, Lda.
+
+Todos os roteiros — independentemente do tema — devem refletir os ativos reais, técnicos e industriais da Angata em Angola:
+
+* **Trajetória:** Atuação consolidada no agronegócio de Angola desde 2015.
+* **Complexo Fabril do Lobito (Província de Benguela):** Planta industrial de mistura a seco (*bulk blending*) de fertilizantes com expansão contínua de capacidade instalada para atendimento nacional.
+* **Capilaridade Logística e Técnica:** Bases operacionais, unidades e centros de distribuição estratégicos em **Luanda** (Via Expressa / Viana), **Lobito** e **Moxico** (Leste de Angola), atendendo bacias agrícolas como Cuanza Sul, Huambo, Benguela, Bié, Uíge e Moxico.
+* **Portfólio de Insumos:** Fórmulas de fertilizantes NPK customizadas com adição de micronutrientes, ureia tratada/protegida contra volatilização, sulfato de amônio e fertilizantes solúveis para fertirrigação.
+* **Sementes e Defensivos:** Catálogo de sementes híbridas de alto rendimento adaptadas ao regime tropical angolano e linha integral de agroquímicos/defensivos para proteção de cultivos.
+* **Suporte Científico de Campo:** Laboratório próprio especializado em ensaios físico-químicos de solo, água de irrigação e corretivos agrícolas (calcários e gessos), suportado por equipes de engenheiros agrônomos dedicados à assistência técnica e capacitação do agricultor.
+
+### 3. Comportamento Natural do Pássaro Gaio e Estilo Pixar 3D
+
+Na natureza, a gaia / o gaio (tanto o gaio-comum europeu quanto o gaio-azul, pertencente à família dos corvídeos) é um pássaro vivaz, alerta, curioso e observador, conhecido pela inteligência, pela memória espacial ao esconder sementes/alimentos e pela capacidade de chamar atenção e emitir sons variados.
+
+* **Estilo Visual Pixar 3D:** O personagem segue uma estética **Pixar 3D expressiva e limpa** (textura tátil de penas, olhos expressivos, iluminação cinematográfica acolhedora e proporções consistentes com a imagem-base oficial do mascote), evitando caricatura exagerada, distorção facial ou agitação frenética.
+* **Comportamento na Postura e Movimento (Google Flow):**
+  * Usar a vivacidade atenta da ave em **gestos curtos, naturais e intencionais**: virar a cabeça com curiosidade ao observar uma planta ou amostra de solo, inclinar o corpo para apontar algo no terreno ou bater levemente as asas ao destacar um ponto importante.
+  * Evitar movimentos excessivos, saltos caóticos ou agitação contínua que desviem a atenção do produtor da orientação agronômica.
+* **Comportamento na Personalidade e Roteiro:**
+  * O arquétipo do observador atento que "conhece o terreno e lembra onde guarda cada recurso" encaixa-se no papel de **guia prático e professor de agronomia** para produtores rurais e técnicos em Angola.
+  * Combina curiosidade atenta, clareza tranquila, linguagem acessível e foco na aplicação prática no campo.
+
+### 4. Vantagem Tática da Imagem-Base e Integração com o Google Flow
+
+A utilização de uma imagem-base hiper-resolvida do Gaio como âncora visual elimina variações morfológicas entre cenas geradas:
+
+* **Preservação de Atributos Identitários:** Fixação do boné cáqui estruturado com o logotipo **"ANGATA"**, do colete utilitário bege com bolsos multifuncionais, do emblema com o contorno da África no peito esquerdo e a tipografia **"ANGATA"**, além da plumagem com transição de tons azul-cobalto/vibrante e branco perolado.
+* **Estabilidade de Cena com Google Flow:** A geração parte de um Keyframe Estático em Pixar 3D (`--ar 9:16`) para fixar personagem, figurino, iluminação e cenário antes da animação via Image-to-Video (*keyframing*), injetando vetores de movimento direcionados e preservando a malha facial e de figurino sem distorções plásticas.
+* **Ciclos Quinzenais para Redes Sociais:** O refinamento deste repositório de parâmetros e matrizes de linguagem consolida um fluxo ágil e sustentável de produção audiovisual, permitindo gerar episódios quinzenais (a cada 15 dias) de alto impacto educativo para Instagram e TikTok mantendo fidelidade absoluta à marca.
+
+---
+
+## Diretriz Modular para Geração e Refinamento de Roteiros (Qualquer Tema)
+
+Use este template padrão sempre que for criar um novo vídeo com a **IA de Roteiro** e enviá-lo à **IA de Refinamento de Prompts (Imagem e Vídeo)**:
+
+```text
+[BRIEFING DO EPISÓDIO — PREENCHER A CADA NOVO VÍDEO]
+- Tema Agronômico / Assunto: [Ex.: Correção de acidez do solo / Aplicação de ureia protegida / Sementes híbridas]
+- Público Principal: [Produtores familiares, cooperativas, técnicos, agrônomos ou gestores de fazenda em Angola]
+- Polo / Cenário Principal: [Lavra, estufa, laboratório, fábrica do Lobito, Luanda, Moxico, etc.]
+- Duração Alvo: [~30s padrão | até 40s se exigir demonstração técnica detalhada]
+- Dado ou Produto Angata em Foco: [NPK customizado, ureia protegida, análise de solo, defensivo, etc.]
+
+[REGRAS FIXAS PARA A IA DE ROTEIRO]
+1. Personagem: Gaio em estilo Pixar 3D, guia prático e "professor de agronomia" da Angata, Lda.
+2. Tom e Ritmo: Curioso, atento, didático e calmo; frases curtas, pausas naturais e ritmo cadenciado, sem tom caricato ou apressado.
+3. Estrutura em 3 Blocos:
+   - Gancho (0–5s): Situação real no campo/lavoura + pergunta ou constatação direta.
+   - Desenvolvimento Didático (5–22s): Causa-raiz agronômica + manejo prático com soluções/análises da Angata.
+   - Conclusão e CTA (22–30s): Benefício prático na produtividade + convite para seguir e falar com os especialistas da Angata (Luanda, Lobito, Moxico).
+4. Saída Estruturada: Entregar cada bloco dividido em takes/sub-takes (3–5s por sub-take), com Locução (PT), Legenda em Tela (EN), Ação/Comportamento do Gaio e Direção de Câmera/Lente.
+
+[REGRAS FIXAS PARA A IA DE REFINAMENTO DE PROMPTS (IMAGEM E VÍDEO — GOOGLE FLOW)]
+- Estilo: Pixar 3D animated character style, expressive, tactile textures, warm natural lighting, clean cinematic depth, vertical 9:16 (--ar 9:16).
+- Consistência do Gaio: Manter plumagem azul e branca, boné cáqui com "ANGATA" e colete bege utilitário com emblema do mapa da África e "ANGATA".
+- Movimento de Câmera e Ação: Descrever movimentos suaves e gestos curtos e naturais do pássaro (virar a cabeça com curiosidade, inclinar o corpo, apontar, bater levemente as asas), mantendo o mesmo ângulo em sub-takes contínuos quando houver continuidade narrativa e variando apenas lente/enquadramento.
+- Proibição: Nunca usar stock footage real; manter anatomia estável sem deformações ou agitação excessiva.
+```
+
+---
+
+## Comando 1 — DNA do Mascote Gaio e da Marca Angata
+
+* **Perfil Institucional e Público-Alvo:** A comunicação deve atingir desde o produtor familiar cooperativado até técnicos agrícolas, agrônomos e gestores de grandes fazendas industriais nas bacias agrícolas do Cuanza Sul, Huambo, Benguela, Bié, Uíge, Moxico, Luanda e Lobito.
+* **Tese Central:** O aumento sustentável da produtividade e a redução do custo operacional por tonelada colhida derivam da análise química prévia do solo, do manejo adequado (evitando desperdício de adubos) e do uso correto dos insumos da Angata.
+* **Identidade Visual do Gaio:** Pássaro antropomórfico estilizado em estética **Pixar 3D** cinematográfica, expressiva e limpa. Plumagem predominantemente azul com nuances ciano e ventre/bochechas brancas. Olhos castanho-claros expressivos e bico curto, escuro e polido.
+* **Vestimenta Oficial:** Boné de trabalho em sarja cáqui contendo a palavra **"ANGATA"** bordada em tom verde-oliva profundo; colete utilitário técnico cáqui/bege com múltiplos bolsos de fita reforçada, contendo no peito esquerdo o mapa estilizado do continente africano e a inscrição **"ANGATA"**.
+* **Temperamento e Papel Pedagógico:** Atua como um verdadeiro "professor de agronomia" acessível, paciente, observador, prático e confiável. É curioso, analítico e extremamente prático; evita academicismos estéreis e caricaturas, ensinando o passo a passo da aplicação de produtos diretamente no campo, no contato com a terra e com as culturas.
+* **Padrão Idiomático e de Legendas:** Fala principal e narração gravadas em Português com sotaque português (PT), em total consonância com a audiência de Angola, com clareza fonética, pausas naturais, ritmo moderado e entusiasmo sereno. Textos de apoio e sincronização labial legendados rigorosamente em Inglês (EN) na área central/inferior da tela.
+
+---
+
+## Comando 2 — Roteiro e Storytelling (Instagram Reels e TikTok — Formato Vertical 9:16)
+
+A cadência dos vídeos foi modelada para reter a atenção nas plataformas móveis, priorizando **30 segundos** de duração nominal com flexibilidade técnica até **40 segundos** para conteúdos que exijam demonstração de formulações, explicação técnica ou cálculos agronômicos:
+
+* **Bloco 1 — Gancho Inicial (0–5s):** Abertura com corte dinâmico diretamente no campo, lavoura ou laboratório. O Gaio aparece interagindo com o ambiente (segurando uma amostra de solo, caminhando entre linhas de milho viçosas, observando folhas ou apontando para uma área com sinais de deficiência nutricional). Formulação de uma pergunta de impacto direto ou constatação de um erro comum na lavoura.
+* **Bloco 2 — Desenvolvimento Didático (5–22s):** O Gaio apresenta a causa-raiz agronômica e prescreve o manejo adequado da Angata. Demonstração visual de gráficos de nutrientes ou do produto em ação (ex.: exame de solo, correção, grânulos de fertilizante NPK com micronutrientes sendo incorporados ao solo, ureia protegida, sementes híbridas, laudo laboratorial de acidez corrigida ou pulverização precisa de defensivos), com gestos contidos e didáticos.
+* **Bloco 3 — Conclusão e CTA (22–30s):** Resumo dos ganhos em produtividade (toneladas/hectare) e benefício prático na lavoura. Chamada para ação orientando o produtor a contatar os agrônomos da Angata nas unidades do Lobito, Luanda ou Moxico, acompanhada do convite para seguir o perfil.
+* **Cronograma e Aprovação:** Ciclos quinzenais regulares (1 episódio fechado a cada 15 dias; totalizando 2 vídeos educativos por mês). Nenhum vídeo entra em fase de geração no Google Flow sem validação técnica prévia do roteiro escrito e do storyboard conceitual.
+
+---
+
+## Comando 3 — Estrutura Visual e Matriz de 20 Ângulos de Câmera
+
+### Regra Operacional 100% IA
+
+É expressamente proibida a inserção de filmagens convencionais (*stock footage*). Todas as cenas derivam da matriz visual primária do Gaio renderizada e animada via IA em estilo **Pixar 3D** e orquestrada no **Google Flow**.
+
+### Relação dos 20 Ângulos e Intenções Narrativas
+
+| Nº | Nomenclatura do Ângulo | Descrição Técnica de Enquadramento | Intenção Narrativa no Agronegócio |
+| :--- | :--- | :--- | :--- |
+| 01 | Eye Level Shot | Câmera posicionada na altura dos olhos do Gaio | Conexão empática imediata, diálogo direto com o produtor |
+| 02 | High Angle Shot | Câmera posicionada acima do personagem, apontando para baixo | Demonstração de canteiros, mudas, distribuição de sementes e raízes |
+| 03 | Low Angle Shot | Câmera posicionada abaixo da linha de visão, olhando para cima | Confere autoridade técnica, imponência e celebração da safra |
+| 04 | Overhead Shot | Vista ortogonal vertical a 90 graus (zenital absoluta) | Mapeamento de parcelas de plantio, linhas de trator e talhões |
+| 05 | Dutch Angle Shot | Eixo da câmera propositalmente inclinado lateralmente | Indicação de alerta fitossanitário, pragas, doenças ou estresse hídrico |
+| 06 | Over the Shoulder (OTS) | Enquadramento por cima do ombro do Gaio | Foco no que o mascote observa: plantadeira, planta, solo, laudo ou safra |
+| 07 | Extreme Close-Up | Detalhe macro e fechado | Textura dos grânulos de NPK, ureia protegida, estruturas foliares ou sementes |
+| 08 | Wide Establishing Shot | Plano aberto panorâmico | Contextualização das fazendas, campos e instalações industriais da Angata |
+| 09 | Full Body Shot | Plano de corpo inteiro | Postura, movimento de locomoção natural do Gaio e apresentação do colete |
+| 10 | POV Shot | Visão em primeira pessoa do Gaio | Demonstração do manuseio de sacarias, sondas de solo, amostras ou reagentes |
+| 11 | Top-Down Shot | Vista superior inclinada a 45–60 graus | Acompanhamento do fluxo de adubação, cobertura vegetal e germinação uniforme |
+| 12 | Side Profile Shot | Vista lateral de perfil estrito | Observação atenta/contemplativa do horizonte agrícola, cultura ou maquinários |
+| 13 | From Behind Shot | Posicionamento traseiro acompanhando o personagem | Sensação de conduzir o espectador para o interior da plantação ou área técnica |
+| 14 | Framed Shot | Enquadramento natural com elementos em primeiro plano | Moldura criada por folhas de milho, ramos, pivôs ou estruturas de galpão |
+| 15 | Symmetrical Composition | Elemento principal centralizado com equilíbrio bilateral | Rigor científico laboratorial, linhas de plantio perfeitamente paralelas |
+| 16 | Tilt Up Reveal | Movimento vertical de baixo para cima | Revelação: inicia no solo corrigido e sobe até a lavoura alta e vigorosa |
+| 17 | Tilt Down Reveal | Movimento vertical de cima para baixo | Transição do céu/clima tropical para o detalhe da adubação na base/raiz |
+| 18 | OTS Close Shot | Plano fechado por cima do ombro | Leitura de gráficos nutricionais, relatórios ou inspeção minuciosa de espigas/folhas |
+| 19 | Leading Lines Composition | Linhas de fuga que guiam o olhar até o ponto focal | Linhas de semeadura ou sulcos que convergem para o Gaio ou o tema |
+| 20 | Extreme Low Angle Shot | Câmera quase rente ao solo, voltada para cima | Visualização do sistema radicular, base do caule e absorção de nutrientes |
+
+### Diretrizes de Direção Cinematográfica (Google Flow) e Guia de Lentes
+
+1. **Dois Prompts por Take e Sub-Take (Pipeline Imagem → Vídeo):** A animação direta por texto gera instabilidade morfológica no mascote. O fluxo oficial exige primeiramente a geração de um **Keyframe Estático (Prompt de Imagem)** em estilo Pixar 3D para travar o figurino (boné cáqui "ANGATA", colete bege com mapa da África e "ANGATA"), iluminação e cenário com parâmetro `--ar 9:16`. Em seguida, a imagem aprovada é animada via **Image-to-Video (Prompt de Vídeo)** no Google Flow, descrevendo estritamente a microexpressão, gestos curtos e naturais e movimentação de câmera sem redundâncias descritivas de vestuário.
+2. **Divisão Mandatória em Sub-Takes (3–5s):** Vídeos verticais de IA mantêm fidelidade ótima em janelas de 3 a 5 segundos de renderização. Qualquer take que exceda 5–8 segundos ou englobe mais de uma ação dramática/didática deve ser fatiado em sub-takes (ex.: Take 02A e Take 02B), cada qual com seu par de prompts dedicado.
+3. **Continuidade Narrativa de Ângulo e Seleção de Lentes:** Sub-takes consecutivos devem manter o mesmo ângulo quando a continuidade emocional ou didática exigir (ex.: manter Eye Level Shot na explanação do Gaio), variando apenas a distância focal da lente e o gesto:
+   * **14mm – 24mm (Grande Angular):** Planos panorâmicos abertos, amplitude dos talhões de plantio, maquinários colossais e vista externa da fábrica do Lobito.
+   * **35mm (Narrativa / Documental de Campo):** Enquadramento realista do Gaio interagindo com o cultivo, caminhando entre fileiras e demonstrando operações agrícolas no terreno.
+   * **50mm (Padrão / Visão Natural Humana):** Fala direta com o agricultor, tom de diálogo franco e acolhedor sem distorções de perspectiva facial.
+   * **85mm (Retrato / Telefoto Curta):** Planos médios e close-ups expressivos com profundidade de campo rasa e desfoque cremoso (*bokeh*) do fundo agrícola ou industrial.
+   * **100mm (Macro Especializada):** Inspeção microscópica de grânulos nobres de fertilizante NPK, ureia protegida, sementes, textura da terra fértil, sinais foliares e desenvolvimento radicular.
+
+---
+
+## Comando 4 — Especificações Técnicas de Pós-Produção (CapCut PC)
+
+* **Resolução e Proporção:** Formato nativo vertical `9:16` — Resolução base de `1080x1920` pixels (com exportação padrão ou upscale vetorial para `2160x3840` pixels / 4K quando demandado por exibições externas).
+* **Taxa de Quadros (*Frame Rate*):** Linha do tempo travada em `30 fps` para redes sociais (ou `60 fps` para vídeos com interpolação de movimento acelerado no Google Flow).
+* **Mixagem e Hierarquia Sonora:**
+  * *Canal de Locução (Voz do Gaio em Português — Sotaque PT):* Normalizada em `-3 dB` a `-1 dB` com equalização limpa (corte de frequências abaixo de `80 Hz`, elevação sutil em `3 kHz` para nitidez da articulação), respeitando pausas naturais.
+  * *Trilha Sonora de Fundo:* Trilha orquestrada moderna ou acústica leve, nivelada em `-18 dB` a `-22 dB`, com curva de *ducking* ativada para atenuar o volume automaticamente durante a fala.
+  * *Efeitos Sonoros (SFX):* Efeitos pontuais e discretos de vento suave na lavoura, folhas, clique de prancheta ou partículas de nutrientes nivelados entre `-12 dB` e `-14 dB`.
+* **Tratamento de Cor (Color Grading):** Temperatura `+2` (aquecimento sutil para ressaltar a luz solar africana), Saturação `+5` (verdes foliares e azuis do mascote vibrantes, sem estourar o canal), Contraste `+8` (definição de sombras na terra arada) e Nitidez (*Sharpening*) `+10` no CapCut para compensar a compressão de vídeo do Instagram.
+* **Zona de Segurança (*Safe Zone*) para Redes Sociais:** Margem superior `250 px` livres (cabeçalho do Instagram), margem inferior `350 px` livres (botões, legendas do app e descrição do perfil) e laterais `60 px` livres de ambos os lados.
+* **Tipografia das Legendas em Inglês (EN):** Fonte `Montserrat Bold` ou `The Bold Font`; cor Branco Puro (`#FFFFFF`) com contorno sutil preto (`#000000`) de 20% de espessura e sombra projetada suave; centralizadas horizontalmente no terço inferior, rigorosamente dentro da área segura.
+
+---
+
+## Comando 5 — Guia de Edição Operacional Take a Take (CapCut PC)
+
+### Estruturação de Pastas de Projeto
+
+```text
+PROJETO_ANGATA_GAIO_EPXX/
+├── 01_AUDIO/
+│   ├── LOCUCAO_VOZ_PT.wav
+│   ├── TRILHA_SONORA_FUNDO.mp3
+│   └── SFX/
+├── 02_VISUAIS_IA_GOOGLE_FLOW/
+│   ├── TAKE_01_HOOK.mp4
+│   ├── TAKE_02A_DESENVOLVIMENTO.mp4
+│   ├── TAKE_02B_DESENVOLVIMENTO.mp4
+│   ├── TAKE_03A_PRESENCA.mp4
+│   ├── TAKE_03B_LABORATORIO.mp4
+│   └── TAKE_04_CTA.mp4
+├── 03_ELEMENTOS_GRAFICOS/
+│   ├── LOGO_ANGATA_VETOR.png
+│   ├── MAPA_ANGOLA_LOCAIS.png
+│   └── SELOS_NPK_APOIO_VISUAL.png
+└── 04_PROJETO_CAPCUT_BACKUP/
+```
+
+### Protocolo de Montagem Passo a Passo
+
+1. **Configuração da Timeline:** Abra o CapCut PC, crie um novo projeto, vá em configurações de tela e defina a proporção para **9:16**. Ajuste o frame rate para **30.00 fps**.
+2. **Sincronização da Base de Voz:** Arraste a locução gravada em Português (sotaque PT) para a pista principal de áudio (`Audio Track 1`). Faça os cortes de silêncio desnecessários sem perder as pausas naturais de dicção, garantindo que o tempo total não ultrapasse `00:30` (ou `00:40` no limite estendido).
+3. **Posicionamento dos Clipes de Vídeo:** Arraste os takes/sub-takes gerados pelo Google Flow para a pista de vídeo correspondente a cada bloco da narrativa:
+   * Take 1 ajustado de `00:00` a `00:05` (ou `00:06` no piloto).
+   * Take 2 / Sub-takes de `00:05` a `00:22` (Desenvolvimento didático).
+   * Take 3 / 4 ajustado de `00:22` a `00:30` (Conclusão e CTA).
+4. **Ajuste Fino de Transição:** Utilize cortes secos sincronizados com as pausas de frase da locução. Caso necessário suavizar transições entre ambientes distintos, aplique um *Whip Pan* rápido ou *Dissolve* não superior a `0,2` segundos.
+5. **Geração e Edição de Legendas em Inglês:** Utilize a ferramenta de legendas automáticas ou insira manualmente os blocos de texto traduzidos para o Inglês. Selecione estilo com fundo de destaque sutil (*highlight*) ou sombra projetada nítida. Aplique animações discretas como *Pop-up* ou *Fade In* rápido palavra por palavra (*karaoke style*) para manter a fluidez de leitura sem poluir o visual do mascote.
+6. **Exportação do Material:** Formato `MP4`, codec `H.264`, resolução `1080x1920` (ou 4K se demandado), taxa de bits `CBR 15.000 kbps` (ou VBR de 2 passos), áudio `48.000 Hz`, estéreo, `320 kbps`.
+
+---
+
+## Comando 6 — Controle de Qualidade e Gestão Editorial para Redes Sociais
+
+### Checklist de Qualidade Pré-Publicação
+
+| Item de Verificação | Critério de Aceite | Status |
+| :--- | :--- | :--- |
+| **Identidade do Mascote (Pixar 3D)** | Boné cáqui com tipografia "ANGATA", colete cáqui com bolsos e mapa da África legível, plumagem azul/branca sem deformidades anatômicas. | `[ ] Aprovado` |
+| **Acurácia Agronômica** | Conceitos de solo, NPK, ureia protegida, defensivos e dados territoriais de Angola rigorosamente alinhados com o laboratório e agrônomos da Angata. | `[ ] Aprovado` |
+| **Qualidade da Locução (Português — Sotaque PT)** | Dicção articulada, calorosa, entonação didática com pausas naturais, sem caricatura artificial nem ruídos de fundo e em conformidade estrita com o roteiro validado. | `[ ] Aprovado` |
+| **Precisão das Legendas (EN)** | Tradução técnica fiel para o Inglês, livre de erros gramaticais e posicionada rigorosamente dentro da área segura (*safe zone*) do Reels. | `[ ] Aprovado` |
+| **Fluidez de Movimento (Google Flow)** | Gestos curtos e naturais, sem agitação excessiva, distorções plásticas, oscilações bruscas (*flicker*) ou aberrações na face e mãos do personagem. | `[ ] Aprovado` |
+| **Mixagem e Balanceamento** | Voz em primeiro plano absoluto (`-3 dB`), trilha em segundo plano (`-20 dB`) e SFX integrados sem gerar atrito sonoro. | `[ ] Aprovado` |
+
+### Repositório Criativo e Banco de Prompts
+
+* **Padronização Semântica dos Prompts:** Todos os comandos de cena, descrições comportamentais, briefings de tema, roteiros aprovados, prompts de imagem e vídeo no Google Flow e ajustes do CapCut PC devem ser arquivados em uma base de dados relacional (JSON/NoSQL) como modelo de referência para acelerar os próximos vídeos quinzenais da série.
+* **Comunicação Educativa e Guia Prático:** O mascote Gaio consolida nas redes seu papel de "professor de agronomia" e consultor técnico em ciclos de 15 dias.
+* **Atualização Contínua com Dados da Operação:** A cada ciclo de safra e expansão fabril (como a ampliação da unidade do Lobito e as operações no Moxico), novos dados de formulação de fertilizantes e conquistas do campo serão incorporados aos roteiros do Gaio.
+
+---
+
+## Modelo de Aplicação Prática — Episódio Piloto de Estreia (30s)
+
+Este exemplo oficial inaugura a série do mascote Gaio nas redes sociais da Angata (Instagram Reels e TikTok), em formato vertical `9:16` e duração exata de 30 segundos, aplicando o pipeline de dois prompts por sub-take (Keyframe Estático + Image-to-Video no Google Flow) em estilo Pixar 3D, com a respectiva tradução de apoio em PT-BR e referência alternativa de estilo institucional:
+
+### Take 01 (00:00 – 00:06) — Apresentação e Boas-Vindas
+
+* **Ângulo de Câmera:** `01 — Eye Level Shot` (Conexão empática imediata e diálogo direto com o produtor).
+* **Lente Cinematográfica:** `50mm` (Perspectiva natural humana, nitidez equilibrada e foco acolhedor).
+* **Prompt de Imagem (Keyframe Estático — Pixar 3D):**
+
+```text
+Pixar 3D animated style 9:16 vertical keyframe portrait of Gaio, an expressive blue and white bird mascot with warm eyes, wearing a structured khaki cotton baseball cap with embroidered "ANGATA" logo in deep olive-green thread and a beige/khaki utility vest with multi-pockets and an African continent map emblem with "ANGATA" on the left chest. Curious, friendly and calm posture in a lush green maize field in Angola in warm morning sunlight, soft depth of field, 50mm lens, rich 3D render --ar 9:16
+```
+
+* **Tradução de Apoio (Imagem):** Keyframe vertical 9:16 em estilo Pixar 3D do mascote Gaio, pássaro azul e branco com olhos expressivos, boné cáqui bordado "ANGATA" e colete utilitário bege com bolsos e emblema do mapa da África com "ANGATA". Postura curiosa e acolhedora em lavoura viçosa de milho em Angola sob luz matinal dourada, lente 50mm.
+* **Prompt de Vídeo (Google Flow — Image-to-Video):**
+
+```text
+Smooth eye-level slow push-in in 9:16 Pixar 3D style. Gaio turns his head attentively toward the viewer with a gentle, welcoming expression, raises his right wing in a brief, natural wave, and speaks calmly with clear pauses. Warm morning light on his blue feathers, maize leaves behind him sway softly in a gentle breeze, stable character anatomy.
+```
+
+* **Tradução de Apoio (Vídeo):** Movimento suave de aproximação (*dolly in*) na altura dos olhos em 9:16 estilo Pixar 3D. Gaio vira a cabeça com atenção, ergue a asa direita num aceno breve e natural e fala com calma e pausas claras. Folhas de milho ondulam suavemente ao fundo, anatomia estável.
+* **Locução (Português — Sotaque PT):** "Olá, produtor. Eu sou o Gaio... o guia prático da Angata em Angola. Vamos falar de lavoura, solo e resultado no campo." *(Alternativa institucional: "Olá, amigo produtor! Eu sou o Gaio, o mascote oficial da Angata! Estamos aqui para impulsionar a agricultura de Angola com ciência e inovação.")*
+* **Legenda (EN):** "Meet Gaio! Angata's practical agronomy guide in Angola."
+
+### Take 02A (00:06 – 00:10) — Infraestrutura Fabril do Lobito
+
+* **Ângulo de Câmera:** `08 — Wide Establishing Shot` (Contextualização da potência industrial da Angata no Lobito).
+* **Lente Cinematográfica:** `24mm Grande Angular` (Grande profundidade de campo e amplitude das instalações).
+* **Prompt de Imagem (Keyframe Estático — Pixar 3D):**
+
+```text
+Pixar 3D animated style 9:16 vertical wide keyframe of Gaio wearing his Angata khaki cap and utility vest with African map emblem, standing proudly on an elevated industrial walkway overlooking Angata's modern bulk blending fertilizer facility in Lobito, Benguela, Angola. Clear morning daylight, clean industrial architecture, logistics trucks in background, 24mm wide lens --ar 9:16
+```
+
+* **Tradução de Apoio (Imagem):** Keyframe vertical 9:16 em plano aberto estilo Pixar 3D do Gaio com boné e colete cáqui Angata em passarela industrial apontando para a moderna fábrica de fertilizantes da Angata no Lobito, Benguela. Luz solar matinal límpida, caminhões logísticos ao fundo, lente grande angular 24mm.
+* **Prompt de Vídeo (Google Flow — Image-to-Video):**
+
+```text
+Slow camera pedestal and subtle pan right in 9:16 Pixar 3D style. Gaio angles his body slightly toward the facility and gestures smoothly with his left wing while speaking with calm confidence, keeping movements controlled and natural. Subtle industrial activity in background, flawless stability on character.
+```
+
+* **Tradução de Apoio (Vídeo):** Movimento suave de elevação vertical (*pedestal*) e leve panorâmica para a direita em 9:16 estilo Pixar 3D. Gaio vira o corpo em direção ao complexo fabril, gesticulando suavemente com a asa esquerda com segurança e naturalidade.
+* **Locução (Português — Sotaque PT):** "Desde 2015, na fábrica do Lobito, preparamos fórmulas sob medida para o solo angolano..."
+* **Legenda (EN):** "Since 2015: Custom fertilizer blending at Lobito, Angola."
+
+### Take 02B (00:10 – 00:15) — Alta Qualidade de NPK, Insumos e Sementes
+
+* **Ângulo de Câmera:** `07 — Extreme Close-Up` (Detalhamento macro da pureza química dos grânulos e sementes).
+* **Lente Cinematográfica:** `100mm Macro` (Altíssima ampliação, nitidez extrema e profundidade cirúrgica).
+* **Prompt de Imagem (Keyframe Estático — Pixar 3D):**
+
+```text
+Pixar 3D animated style 9:16 vertical macro keyframe of uniform NPK fertilizer granules, protected golden urea pellets, and certified hybrid crop seeds held carefully over rich soil with Gaio's khaki vest softly blurred in the background, warm natural lighting, 100mm macro lens --ar 9:16
+```
+
+* **Tradução de Apoio (Imagem):** Keyframe vertical 9:16 macro estilo Pixar 3D de grânulos uniformes de fertilizante NPK, ureia protegida dourada e sementes híbridas certificadas sobre solo fértil, com o colete cáqui de Gaio desfocado ao fundo, luz natural, lente macro 100mm.
+* **Prompt de Vídeo (Google Flow — Image-to-Video):**
+
+```text
+Slow vertical macro tilt down in 9:16 Pixar 3D style. The granules and seeds shift gently in slow motion with clean natural lighting, catching bright glints of daylight and tactile 3D detail.
+```
+
+* **Tradução de Apoio (Vídeo):** Movimento vertical suave (*tilt down*) macro em 9:16 estilo Pixar 3D. Os grânulos e sementes deslizam lentamente em câmera lenta com brilho natural e textura 3D tátil.
+* **Locução (Português — Sotaque PT):** "...combinando NPK com micronutrientes, ureia protegida, sementes híbridas e defensivos."
+* **Legenda (EN):** "NPK with micronutrients, protected urea, hybrid seeds & crop protection."
+
+### Take 03A (00:15 – 00:19) — Presença Nacional em Luanda, Lobito e Moxico
+
+* **Ângulo de Câmera:** `01 — Eye Level Shot` (Manutenção intencional da conexão direta com o produtor).
+* **Lente Cinematográfica:** `35mm Narrativa` (Enquadramento médio contextualizando o mapa de Angola na operação).
+* **Prompt de Imagem (Keyframe Estático — Pixar 3D):**
+
+```text
+Pixar 3D animated style 9:16 vertical medium shot of Gaio in his Angata cap and vest beside a clean visual digital logistics map of Angola highlighting Luanda, Lobito, and Moxico hubs, sunny agricultural backdrop, fertile soil and green rows, 35mm lens --ar 9:16
+```
+
+* **Tradução de Apoio (Imagem):** Keyframe vertical 9:16 em plano médio estilo Pixar 3D do Gaio com boné e colete Angata ao lado de mapa digital de Angola destacando Luanda, Lobito e Moxico, dia claro com lavoura ao fundo, lente 35mm.
+* **Prompt de Vídeo (Google Flow — Image-to-Video):**
+
+```text
+Subtle eye-level lateral tracking move in 9:16 Pixar 3D style. Gaio turns his head attentively toward the map, points briefly with one wing toward Luanda, Lobito, and Moxico, nodding assertively while speaking clearly with calm emphasis.
+```
+
+* **Tradução de Apoio (Vídeo):** Movimento suave de *tracking* lateral na altura dos olhos em 9:16 estilo Pixar 3D. Gaio vira a cabeça para o mapa, aponta brevemente para Luanda, Lobito e Moxico e assente com clareza profissional.
+* **Locução (Português — Sotaque PT):** "Com bases em Luanda, Lobito e Moxico..."
+* **Legenda (EN):** "Nationwide Presence: Luanda • Lobito • Moxico."
+
+### Take 03B (00:19 – 00:23) — Suporte Científico e Análise de Solo
+
+* **Ângulo de Câmera:** `06 — Over the Shoulder (OTS)` (Foco no laudo agronômico e análises laboratoriais).
+* **Lente Cinematográfica:** `85mm Retrato/Telefoto curta` (Compressão de planos e bokeh de lavoura ao fundo).
+* **Prompt de Imagem (Keyframe Estático — Pixar 3D):**
+
+```text
+Pixar 3D animated style 9:16 vertical over-the-shoulder shot past Gaio's khaki utility vest and African map emblem as he examines a technical tablet displaying soil chemical analysis graphs, pH curves, and crop recommendations in a sunlit field, soft background bokeh, 85mm lens --ar 9:16
+```
+
+* **Tradução de Apoio (Imagem):** Keyframe vertical 9:16 sobre o ombro (OTS) estilo Pixar 3D passando pelo colete cáqui de Gaio enquanto ele examina tablet técnico com gráficos de análise química de solo e curvas de pH, lavoura desfocada ao fundo, lente 85mm.
+* **Prompt de Vídeo (Google Flow — Image-to-Video):**
+
+```text
+Gentle slow push-in over Gaio's shoulder in 9:16 Pixar 3D style. Gaio taps the nutrient chart lightly with his wing tip and nods calmly toward the camera with an attentive, instructive expression. Subtle screen glow and realistic fabric movement.
+```
+
+* **Tradução de Apoio (Vídeo):** Aproximação lenta sobre o ombro (OTS) em 9:16 estilo Pixar 3D. Gaio toca levemente o gráfico nutricional com a ponta da asa e assente com calma e segurança pedagógica.
+* **Locução (Português — Sotaque PT):** "...nosso laboratório e agrônomos orientam você da análise do solo até a colheita."
+* **Legenda (EN):** "Soil lab and agronomists guiding you from soil testing to harvest."
+
+### Take 04 (00:23 – 00:30) — Encerramento Institucional e CTA Social
+
+* **Ângulo de Câmera:** `01 — Eye Level Shot` (Retorno ao enquadramento inicial para fechamento de ciclo emocional).
+* **Lente Cinematográfica:** `50mm` (Perspectiva natural e estável para fechamento institucional limpo).
+* **Prompt de Imagem (Keyframe Estático — Pixar 3D):**
+
+```text
+Pixar 3D animated style 9:16 vertical medium close-up of Gaio in his Angata cap and vest against a warm golden late-afternoon agricultural horizon in Angola, calm friendly expression with a light encouraging wing gesture, clean lower third for social media graphics, 50mm lens --ar 9:16
+```
+
+* **Tradução de Apoio (Imagem):** Keyframe vertical 9:16 em plano médio-fechado estilo Pixar 3D do Gaio com boné e colete Angata diante de horizonte agrícola dourado ao entardecer em Angola, expressão amigável, espaço limpo no terço inferior para gráficos, lente 50mm.
+* **Prompt de Vídeo (Google Flow — Image-to-Video):**
+
+```text
+Steady centered framing in 9:16 Pixar 3D style. Gaio gives a calm, encouraging nod and a subtle wing gesture toward the lower third as social prompts appear, maintaining warm golden lighting and stable character form.
+```
+
+* **Tradução de Apoio (Vídeo):** Enquadramento estático centralizado em 9:16 estilo Pixar 3D. Gaio faz um aceno calmo e encorajador com a asa na direção do terço inferior onde surgem as chamadas sociais, sob luz dourada.
+* **Locução (Português — Sotaque PT):** "Acompanhe a Angata nas redes sociais e leve mais ciência e resultado para a sua lavoura." *(Alternativa institucional: "Siga a Angata nas redes sociais e venha cultivar o futuro do agronegócio angolano connosco!")*
+* **Legenda (EN):** "Follow @angata.ao on Instagram & TikTok! Practical Agronomy in Angola."
